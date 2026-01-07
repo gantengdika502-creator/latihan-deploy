@@ -1,0 +1,198 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Cafe Cozy</title>
+
+  <!-- Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Google+Sans+Flex:opsz,wght@6..144,1..1000&family=Poppins:ital,wght@0,100;0,300;0,400;0,700;1,700&display=swap"
+    rel="stylesheet" />
+
+  <!-- My style -->
+  <link rel="stylesheet" href="css/style.css" />
+
+  <!-- Feather Icon -->
+  <script src="https://unpkg.com/feather-icons"></script>
+</head>
+
+<body>
+  <!-- Navbar start -->
+  <nav class="navbar">
+    <a href="#" class="navbar-logo">Urban<span>Starlet</span></a>
+
+    <div class="navbar-nav">
+      <a href="#home">Home</a>
+      <a href="#about">Tentang</a>
+      <a href="#menu">Menu</a>
+      <a href="#contact">Kontak</a>
+    </div>
+
+    <div class="navbar-extra">
+      <a href="#" id="search"><i data-feather="search"></i></a>
+      <a href="#" id="shopping-cart"><i data-feather="shopping-cart"></i></a>
+      <a href="#" id="hamburger-menu"><i data-feather="menu"></i></a>
+    </div>
+  </nav>
+  <!-- Navbar end -->
+
+  <!-- Hero Section -->
+  <section class="hero" id="home">
+    <main class="content">
+      <h1>Ayo datang dan rasakan sendiri cozy-nya <span>UrbanStarlet.</span></h1>
+      <p>Your Daily Dose of Urban Elegance.</p>
+      <a href="#" class="cta">Buy item</a>
+    </main>
+  </section>
+
+  <!-- About section -->
+  <section id="about" class="about">
+    <h2><span>Tentang</span> Kami</h2>
+
+    <div class="row">
+      <div class="about-img">
+        <img src="image/Tentang.jpg" alt="Tentang Kami" />
+      </div>
+
+      <div class="content">
+        <h3>Kenapa memilih kopi kami?</h3>
+        <p>
+          Urban Starlet Café di Malang adalah tempat nongkrong yang mengusung konsep modern dan aesthetic,
+          menawarkan suasana nyaman dengan desain interior yang Instagrammable.
+        </p>
+        <p>
+          Dengan pelayanan ramah dan menu variatif, Urban Starlet adalah tempat yang cocok untuk menikmati waktu
+          luang di tengah kota Malang.
+        </p>
+      </div>
+    </div>
+  </section>
+
+  <!-- Menu Section -->
+  <section class="menu" id="menu">
+    <h2><span>US</span> Menu</h2>
+    <p>Seleksi menu eksklusif kami siap menghadirkan pengalaman rasa yang berkelas.</p>
+
+    <div class="row">
+      <div class="menu-card">
+        <img src="image/Regal.jpg" alt="Susu Regal" />
+        <h3 class="menu-card-title">- Susu Regal -</h3>
+        <p class="menu-card-price">IDR 55K</p>
+      </div>
+
+      <div class="menu-card">
+        <img src="image/Chocolate.jpg" alt="Chocolate" />
+        <h3 class="menu-card-title">- Chocolate -</h3>
+        <p class="menu-card-price">IDR 55K</p>
+      </div>
+
+      <div class="menu-card">
+        <img src="image/Peach.jpg" alt="Matcha" />
+        <h3 class="menu-card-title">- Matcha -</h3>
+        <p class="menu-card-price">IDR 58K</p>
+      </div>
+
+      <div class="menu-card">
+        <img src="image/Redvelvet.jpg" alt="Redvelvet" />
+        <h3 class="menu-card-title">- Redvelvet -</h3>
+        <p class="menu-card-price">IDR 58K</p>
+      </div>
+
+      <div class="menu-card">
+        <img src="image/Pizza.jpg" alt="Pizza" />
+        <h3 class="menu-card-title">- Pizza -</h3>
+        <p class="menu-card-price">IDR 199K</p>
+      </div>
+
+      <div class="menu-card">
+        <img src="image/Katsu.jpg" alt="Katsu" />
+        <h3 class="menu-card-title">- Katsu -</h3>
+        <p class="menu-card-price">IDR 150K</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- Contact Section -->
+  <section id="contact" class="contact">
+    <h2><span>US</span> Contact</h2>
+    <p>Elevate your experience — reach us anytime.</p>
+
+    <div class="row">
+
+      <iframe class="map"
+        src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d69904.6829282063!2d112.6092990640199!3d-7.934300730053347!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x2e788391fcfda4d9%3A0x4fcb6050e03ce68f!2sURBANSTARLET!5e0!3m2!1sid!2sid!4v1764766396797!5m2!1sid!2sid"
+        allowfullscreen="" loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe>
+
+      <!-- Input nama -->
+      <form action="">
+        <div class="input-group">
+          <i data-feather="user"></i>
+          <input type="text" placeholder="nama" />
+        </div>
+      </form>
+
+      <!-- Input email -->
+      <form action="">
+        <div class="input-group">
+          <i data-feather="mail"></i>
+          <input type="text" placeholder="email" />
+        </div>
+      </form>
+
+      <!-- Input no hp + tombol -->
+      <form action="">
+        <div class="input-group">
+          <i data-feather="phone"></i>
+          <input type="text" placeholder="no hp" />
+        </div>
+
+        <button type="submit" class="btn">kirim pesan</button>
+      </form>
+
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer>
+    <div class="sosial">
+      <a href="#"><i data-feather="instagram"></i></a>
+      <a href="#"><i data-feather="twitter"></i></a>
+      <a href="#"><i data-feather="facebook"></i></a>
+    </div>
+
+    <div class="links">
+      <a href="#home">Home</a>
+      <a href="#about">Tentang kami</a>
+      <a href="#menu">Menu</a>
+      <a href="#contact">Kontak</a>
+    </div>
+
+    <div class="credit">
+      <p>Created by <a href="#">Dani Andhikaa S</a>. &copy; 2025.</p>
+    </div>
+  </footer>
+
+  <!-- Feather Icons -->
+  <script> feather.replace(); </script>
+
+  <!-- My Javascript -->
+  <script src="js/script.js"></script>
+<script>
+document.addEventListener("click", function(e) {
+    const ripple = document.createElement("div");
+    ripple.classList.add("click-ripple");
+    ripple.style.left = e.clientX + "px";
+    ripple.style.top = e.clientY + "px";
+    document.body.appendChild(ripple);
+
+    setTimeout(() => {
+        ripple.remove();
+    }, 500);
+});
+</script>
+</body>
+</html>
